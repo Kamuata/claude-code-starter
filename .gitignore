@@ -1,0 +1,82 @@
+# ---- Claude Code ----
+# Personal/local settings — never commit
+.claude/settings.local.json
+.claude/.credentials.json
+
+# Per-user state, caches, transcripts, todos
+.claude/cache/
+.claude/sessions/
+.claude/transcripts/
+.claude/todos/
+.claude/projects/
+.claude/statsig/
+.claude/shell-snapshots/
+.claude/ide/
+
+# Keep these committed (shared across the team) — listed for clarity, do NOT add to ignore:
+#   CLAUDE.md
+#   .claude/settings.json
+#   .claude/agents/
+#   .claude/commands/
+#   .claude/skills/
+#   .claude/hooks/
+
+# Anthropic / SDK noise
+.anthropic/
+*.claude.log
+
+# ---- Secrets & env ----
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+secrets/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Editors / IDEs ----
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- Logs & temp ----
+*.log
+logs/
+tmp/
+.tmp/
+*.tmp
+
+# ---- Node / JS ----
+node_modules/
+.pnp.*
+.yarn/cache
+.yarn/install-state.gz
+dist/
+build/
+.next/
+.turbo/
+.vercel/
+coverage/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Misc build artifacts ----
+*.tsbuildinfo
+.cache/
